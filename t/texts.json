@@ -1,0 +1,20 @@
+{
+  "uk": {
+    "title": "Дурнярня",
+    "invited": "Тебе кличуть за стіл",
+    "how": "Відкрий гру «Дурнярня», натисни «Грати через інтернет» і введи цей код.",
+    "copy": "Скопіювати код",
+    "copied": "Скопійовано",
+    "wrong": "У посиланні немає коду столу. Попроси нове.",
+    "about": "Що це за гра?"
+  },
+  "en": {
+    "title": "Durniarnia",
+    "invited": "You are invited to a table",
+    "how": "Open the game Durniarnia, tap “Play over the internet” and enter this code.",
+    "copy": "Copy the code",
+    "copied": "Copied",
+    "wrong": "This link has no code of a table. Ask for a new one.",
+    "about": "What is this game?"
+  }
+}

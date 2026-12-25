@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Durniarnia</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; padding: 24px;
+    box-sizing: border-box; text-align: center; background: #21142d; color: #fff6e5;
+    font: 18px/1.5 system-ui, sans-serif; }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  p { max-width: 22em; margin: 0 auto 16px; }
+  #code { font-size: 52px; font-weight: 700; letter-spacing: .12em; }
+  button { min-height: 48px; padding: 0 28px; border: 0; border-radius: 24px; font: inherit;
+    font-weight: 700; background: #ffc94a; color: #2b1838; }
+  a { display: inline-block; margin-top: 16px; padding: 12px; color: #cdb8e0; }
+</style>
+</head>
+<body>
+<!-- A phone with the game opens it instead of this page, see src/services/deep_link.gd. -->
+<main hidden>
+  <h1 id="invited"></h1>
+  <p id="code"></p>
+  <p id="how"></p>
+  <button id="copy" type="button"></button>
+  <p><a id="about" href="/"></a></p>
+</main>
+<script>
+  (async () => {
+    const texts = await (await fetch('texts.json')).json();
+    const language = navigator.languages.some((l) => l.startsWith('uk')) ? 'uk' : 'en';
+    const text = texts[language];
+    const byId = (id) => document.getElementById(id);
+    const code = /^\?(\d{6})$/.exec(location.search)?.[1];
+    document.documentElement.lang = language;
+    document.title = text.title;
+    byId('invited').textContent = code ? text.invited : text.title;
+    byId('how').textContent = code ? text.how : text.wrong;
+    byId('code').textContent = code ?? '';
+    byId('about').textContent = text.about;
+    byId('copy').hidden = !code;
+    byId('copy').textContent = text.copy;
+    byId('copy').onclick = async () => {
+      await navigator.clipboard.writeText(code);
+      byId('copy').textContent = text.copied;
+    };
+    document.querySelector('main').hidden = false;
+  })();
+</script>
+</body>
+</html>

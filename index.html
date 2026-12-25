@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#21142d">
+  <link rel="canonical" href="https://durniarnia.nvos.com.ua/">
+  <title>Durniarnia — Durak Card Game</title>
+  <meta name="description" content="Durak with friends, bots or new opponents. The loser gets a hat. Durniarnia is coming soon to Android.">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:site_name" content="Durniarnia">
+  <meta property="og:title" content="Durniarnia — Durak Card Game">
+  <meta property="og:description" content="Durak with friends, bots or new opponents. The loser gets a hat. Durniarnia is coming soon to Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://durniarnia.nvos.com.ua/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:image" content="https://durniarnia.nvos.com.ua/assets/icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Durniarnia game icon: a card with a spade in a jester crown">
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Durniarnia",
+    "alternateName": "Дурнярня",
+    "url": "https://durniarnia.nvos.com.ua/",
+    "image": "https://durniarnia.nvos.com.ua/assets/icon-512.png",
+    "description": "Durak with friends, bots or new opponents. The loser gets a hat. Durniarnia is coming soon to Android.",
+    "gamePlatform": "Android",
+    "inLanguage": ["uk", "en"]
+  }
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/i18n.js"></script>
+</head>
+<body class="bg-[#21142d] text-[#fff6e5] font-sans antialiased flex flex-col min-h-screen selection:bg-[#ffc94a] selection:text-[#2b1838]">
+
+  <!-- Header -->
+  <header class="bg-[#21142d]/90 backdrop-blur-md border-b border-white/10 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 group">
+        <img src="assets/icon-192.png" alt="" class="w-9 h-9 rounded-xl group-hover:scale-105 transition-transform">
+        <span class="font-bold text-lg tracking-tight whitespace-nowrap">Durniarnia</span>
+      </a>
+      <nav class="flex items-center gap-4 lg:gap-6 text-sm font-medium text-[#cdb8e0] whitespace-nowrap">
+        <a href="#features" class="hover:text-[#ffc94a] transition-colors hidden sm:inline-block">Features</a>
+        <a href="#screenshots" class="hover:text-[#ffc94a] transition-colors hidden sm:inline-block">Screenshots</a>
+        <a href="#contact" class="hover:text-[#ffc94a] transition-colors hidden md:inline-block">Contact</a>
+        <a href="privacy-policy.html" class="hover:text-[#ffc94a] transition-colors hidden lg:inline-block">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-[#ffc94a] transition-colors hidden lg:inline-block">Terms</a>
+        <select id="lang-select" aria-label="Language" class="text-sm bg-[#3a2150] border border-white/20 rounded-lg px-2 py-1.5 text-[#fff6e5] focus:outline-none focus:ring-2 focus:ring-[#ffc94a] cursor-pointer">
+          <option value="uk">Українська</option>
+          <option value="en" selected>English</option>
+        </select>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-b from-[#4a2a66] to-[#21142d] py-12 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div class="text-center lg:text-left">
+          <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight text-[#ffc94a]">Durniarnia</h1>
+          <p class="mt-4 text-2xl font-semibold">Who is the fool tonight?</p>
+          <p class="mt-6 text-lg sm:text-xl text-[#cdb8e0] leading-relaxed">The good old game of Durak, with friends in one room, with friends in another city or with bots. Whoever loses gets a hat.</p>
+          <!-- TODO-S1: replace this badge with the Google Play link when the store page is live -->
+          <p class="mt-8 inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-[#ffc94a] text-[#2b1838] font-bold">Coming soon on Google Play</p>
+          <p class="mt-4 text-sm text-[#cdb8e0]">Free to play. The released game will contain ads and optional purchases. No loot boxes, no bets.</p>
+        </div>
+        <img src="assets/screenshots/en/02_result.webp" data-shot="02_result" width="720" height="1280" alt="The end of a deal: the loser wears a frog hat and epaulets of sixes" class="w-full max-w-[17rem] sm:max-w-xs mx-auto h-auto rounded-[2rem] border-4 border-[#5a3a78] shadow-2xl">
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section id="features" class="py-16 scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <h2 class="text-3xl font-bold tracking-tight">The Durak You Know, With More Fun</h2>
+          <p class="mt-3 text-[#cdb8e0]">The rules are strict, the punishment is silly.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/frog.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">A Hat for the Fool</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">Win the last duel and the loser wears your hat for the whole next deal: a frog, a traffic cone, a jester cap. Finish with sixes and add epaulets.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/robot.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">Play Without the Internet</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">Bots of three levels are always ready. They never see hidden cards, and they are always shown as bots.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/fox.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">Friends Nearby</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">One phone opens a table over Wi-Fi or a hotspot, the others scan a QR code. No internet, no account.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/horse.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">Friends Far Away</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">Send a link or a 6-digit code to open a private table, or find opponents in a quick game with a season rating.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/jester.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">Your House Rules</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">Throw-in or transfer, 24, 36 or 52 cards, teams, an express pace, and even a mode where you may cheat until somebody notices.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-[#3a2150] border border-white/10">
+            <img src="assets/art/cossack.svg" width="64" height="64" alt="" class="w-16 h-16 mb-4">
+            <h3 class="text-lg font-semibold text-[#ffc94a] mb-2">Decks and Tables</h3>
+            <p class="text-[#cdb8e0] text-sm leading-relaxed">Embroidery, Petrykivka painting, Cossacks or cats on your cards. Suits and ranks stay where they always are.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="py-16 bg-[#1a1024] scroll-mt-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold tracking-tight text-center mb-12">Screenshots</h2>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <img src="assets/screenshots/en/01_table.webp" data-shot="01_table" width="720" height="1280" loading="lazy" alt="A table with four players: one card is beaten, two are waiting" class="w-full h-auto rounded-2xl border border-white/10 shadow-xl">
+          <img src="assets/screenshots/en/02_result.webp" data-shot="02_result" width="720" height="1280" loading="lazy" alt="The end of a deal: the loser wears a frog hat and epaulets of sixes" class="w-full h-auto rounded-2xl border border-white/10 shadow-xl">
+          <img src="assets/screenshots/en/03_wardrobe.webp" data-shot="03_wardrobe" width="720" height="1280" loading="lazy" alt="The wardrobe with hats for the loser" class="w-full h-auto rounded-2xl border border-white/10 shadow-xl">
+          <img src="assets/screenshots/en/04_rules.webp" data-shot="04_rules" width="720" height="1280" loading="lazy" alt="The setup of a game with house rules" class="w-full h-auto rounded-2xl border border-white/10 shadow-xl">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 scroll-mt-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-2xl sm:text-3xl font-bold">Questions or Feedback?</h2>
+        <p class="mt-3 text-[#cdb8e0]">Write to us about the game, your account or your privacy.</p>
+        <a href="mailto:nvos.dev@gmail.com" class="mt-6 inline-block px-6 py-3 bg-[#5a3a78] font-medium rounded-xl hover:bg-[#6b478e] transition-colors">nvos.dev@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/icon-192.png" alt="" class="w-8 h-8 rounded-lg">
+        <span class="font-bold">Durniarnia</span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-6 text-sm text-[#cdb8e0]">
+        <a href="privacy-policy.html" class="hover:text-[#ffc94a] transition-colors">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-[#ffc94a] transition-colors">Terms of Service</a>
+        <a href="mailto:nvos.dev@gmail.com" class="hover:text-[#ffc94a] transition-colors">Contact</a>
+      </div>
+      <p class="text-sm text-[#cdb8e0]"><span translate="no">&copy; 2026 FOP Nikita Vostrykov.</span> <span>All rights reserved.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

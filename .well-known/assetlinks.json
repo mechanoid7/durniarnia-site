@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nvos.durniarnia",
+      "sha256_cert_fingerprints": [
+        "AA:A3:75:1A:0C:AF:91:60:D3:C4:6D:ED:A7:A2:EF:12:F1:17:7A:31:E6:8F:D1:0A:86:AD:07:6D:4F:C9:CF:22"
+      ]
+    }
+  }
+]
