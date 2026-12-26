@@ -16,7 +16,7 @@ Landing page, Privacy Policy, Terms of Service, the page behind the links to a t
 
 A link `https://durniarnia.nvos.com.ua/t/?123456` opens the installed game at this table. The game needs two things from this website, so do not rename or remove them:
 
-- `.well-known/assetlinks.json` tells Android that the domain belongs to the game. It holds the SHA-256 fingerprint of the key that signs the APK. Now it is the debug key of the owner's computer. **Add the key of Google Play before the release**: Play Console ➔ App signing ➔ SHA-256. `.nojekyll` is needed too, because without it GitHub Pages leaves out folders that start with a dot.
+- `.well-known/assetlinks.json` tells Android that the domain belongs to the game. It holds the SHA-256 fingerprints of the keys that sign the game: three of Google Play (two for Android 17 and later, one for older versions; Play Console ➔ App signing) and, as the last one, the debug key of the owner's computer for test builds. **Remove the debug key before the release.** `.nojekyll` is needed too, because without it GitHub Pages leaves out folders that start with a dot.
 - `t/index.html` with `t/texts.json` shows the code on a phone without the game.
 
 Check on a phone: `adb shell pm get-app-links com.nvos.durniarnia` has to say `verified`.
@@ -64,18 +64,13 @@ When a page changes, update its `lastmod` in `sitemap.xml`.
 
 ### Legal (blocks release)
 
-Every item is highlighted on the page. The whole text also needs a check by a person with legal knowledge, who should also say whether a Ukrainian version is required. After that, remove the draft notice from both pages.
+Every item is highlighted on the page. The minimum age is 16, decided by the owner on 26 December 2026; the target audience in Play Console must match. Two answers follow the Fuel Counter website and still need a confirmation of the owner: laws of Ukraine, support emails kept for up to 12 months. The whole text also needs a check by a person with legal knowledge, who should also say whether a Ukrainian version is required. After that, remove the draft notice from both pages.
 
 | ID | What | Where |
 |---|---|---|
 | L1 | Effective date | both pages |
 | L2 | Postal address and registration details of the operator | both pages |
-| L3 | Target age group: minimum age, the "Children" section | both pages |
-| L4 | Ads and purchases, when they are added to the game | privacy |
 | L5 | When accounts that nobody uses are deleted; the game server does not delete them now | privacy |
-| L7 | Retention period of support emails | privacy |
-| L10 | Governing law and competent courts | terms |
-| L11 | Purchases, refunds and ads, when they are added to the game | terms |
 
 Update the legal pages when the game starts to collect, show or sell something new, or when the game server moves to another country.
 

@@ -45,7 +45,7 @@
     <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-6 sm:p-12">
       <!-- Remove this notice when every TODO on the page is resolved -->
       <div class="mb-8 rounded-xl border-2 border-yellow-400 bg-yellow-50 p-4 text-sm leading-relaxed text-yellow-950">
-        <strong>Draft, not in force yet.</strong> The game is not released. This text describes the game as it works now. Highlighted TODO items must be resolved, and the text checked, before release.
+        <strong>Draft, not in force yet.</strong> The game is not released. This text describes the test build of the game, where the ads and the store are test ones. Highlighted TODO items must be resolved, and the text checked, before release.
       </div>
 
       <div class="legal-content">
@@ -56,31 +56,40 @@
 
         <h2>Summary</h2>
         <ul>
-          <li>Games with bots work without the internet, and nothing leaves your phone.</li>
+          <li>Games with bots work without the internet. We receive nothing about them.</li>
           <li>In a Wi-Fi game the phones talk to each other directly. We receive nothing.</li>
-          <li>For internet games our server keeps a small account: the name you typed, your friends, your statistics and your rating. We do not ask for an email address, a phone number or a real name.</li>
+          <li>For internet games our server keeps a small account: the name you typed, your friends, your statistics, your rating and your coins. We do not ask for an email address, a phone number or a real name.</li>
+          <li>Signing in with Google is optional. We keep only a one-way code of your Google account, not your email address.</li>
+          <li>The Game shows ads from Google AdMob between games with bots. Purchases are paid through Google Play and checked by RevenueCat. We never see your card.</li>
           <li>Other players see your name, so choose one that does not say who you are. The best 100 players of a season are listed for everybody.</li>
           <li>Your own photo is shown only at Wi-Fi tables and at tables with a code. Our server passes it on and does not store it.</li>
           <li>You can delete the account in the Game at any time.</li>
         </ul>
 
         <h2>Data Stored on Your Device</h2>
-        <p>The Game saves your name, language, settings, rules, looks, your own photo if you chose one, the address or code of the last table, and two random secrets that let you return to your seat and to your account. This data stays in the private storage of the Game. It is not part of the Android backup. Clearing the data of the Game or uninstalling it deletes it.</p>
+        <p>The Game saves your name, language, settings, rules, looks, your own photo if you chose one, the address or code of the last table, the last known prices, the items you bought for coins, and two random secrets that let you return to your seat and to your account. The ad and purchase services described below keep their own data there too, such as your answer about ads and your purchases. This data stays in the private storage of the Game. It is not part of the Android backup. Clearing the data of the Game or uninstalling it deletes it.</p>
 
         <h2>Wi-Fi Games</h2>
         <p>One phone opens the table, and the others connect to it inside the same Wi-Fi network or hotspot. The phones exchange what the table needs: the address in the local network, a random secret for the seat, your name, looks and photo, your moves, phrases and reactions. This data does not go through our server.</p>
 
         <h2>Internet Games</h2>
-        <p>Your first internet game creates an account on our server. It contains:</p>
+        <p>An account on our server is created when you first use internet play, friends, coins or the account screen. It contains:</p>
         <ul>
           <li>your name in the Game and a public player code of 8 digits;</li>
-          <li>a one-way code (hash) of the random secret on your phone, so that only your phone opens the account;</li>
+          <li>a one-way code (hash) of the random secret on your phone, so that only your phone opens the account, and the same for each other phone that you add;</li>
+          <li>if you sign in with Google, a one-way code (hash) of the identifier of your Google account;</li>
+          <li>the looks you chose: hat, avatar, deck, table and effects;</li>
           <li>your friends, friend requests and blocked players;</li>
-          <li>your statistics, rating, season, best league and achievements.</li>
+          <li>your statistics, rating, season, best league and achievements;</li>
+          <li>your coins, the items you bought for them, and how many ads you watched for coins on the last day.</li>
         </ul>
         <p>While you play, the server also processes your IP address, your moves, looks, phrases and reactions. The IP address is kept only in memory, to limit the number of connections and tables and to protect the server. We do not write it to a log. Tables are not saved.</p>
         <p><b>Who sees what.</b> Everybody at the table sees your name, looks, moves, phrases and reactions. Friends see your statistics, rating and whether you are playing. The list of the best 100 players of a season shows names and ratings to everybody who plays over the internet, without player codes.</p>
 
+        <h2>Signing In With Google</h2>
+        <p>You can play without it. If you sign in, your account can be opened on another phone. Android shows the window of Google, and Google gives the Game a signed confirmation. Our server checks the signature and stores only a one-way code (hash) of the identifier of your Google account. The confirmation also contains your email address, name and picture; we do not read, store or share them. We get no access to your mail, files or contacts.</p>
+        <p>You can remove the connection in your <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google Account</a>. The one-way code stays with the account in the Game until you delete that account.</p>
+        
         <h2>Your Photo</h2>
         <p>You can choose a picture as your avatar. The Game opens the picture chooser of Android and receives only the file that you pick. It cuts out a small square and saves it again, which removes the location and other hidden data of the file. The photo is shown to players at Wi-Fi tables and at internet tables that need a code. Strangers in a quick game see the built-in avatar instead. Our server only passes the photo on to the players at the table and does not store it.</p>
 
@@ -90,8 +99,23 @@
         <h2>Camera</h2>
         <p>The Game can join a Wi-Fi table by a QR code. It asks for the camera permission when you open the scanner for the first time. The picture is read on your phone and is never saved or sent. Without the permission you can type the address of the table.</p>
 
-        <h2>Ads and Purchases</h2>
-        <p>The Game has no ads, no purchases and no analytics now. <mark>TODO L4: ads and purchases are planned; describe them here before they are added to the Game</mark></p>
+        <h2>Ads</h2>
+        <p>The Game shows ads from Google AdMob between games with bots, never during a deal. In the shop you can also choose to watch an ad for coins. The purchase "No ads" removes the ads between games; the ads for coins stay, because you start them yourself.</p>
+        <p>To show, limit and measure ads and to prevent fraud, the ad software of Google collects and shares:</p>
+        <ul>
+          <li>your IP address, from which your approximate location can be estimated;</li>
+          <li>identifiers of the device, such as the Android advertising ID and the app set ID;</li>
+          <li>how you use the Game and its ads, for example starts, taps and watched videos;</li>
+          <li>diagnostic data, such as the start time and crashes.</li>
+        </ul>
+        <p>Where the law requires it, for example in the European Economic Area and the United Kingdom, the Game first shows the consent form of Google, and no ad is requested before the form allows it. You can change your answer in "Settings" ➔ "Ads and privacy". You can also reset or delete the advertising ID in the settings of Android. Google explains its part in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a>.</p>
+        <p><b>Coins for an ad.</b> When you watch an ad for coins, our server gives your phone a random one-time ticket. Google sends the ticket back to our server to confirm that the ad was watched. Google does not get your name or your player code from us.</p>
+        
+        <h2>Purchases</h2>
+        <p>Google Play takes the payment. We do not receive the number of your card. As the seller we can see the details of an order in Google Play, such as its number, product, price, date and country.</p>
+        <p>RevenueCat, Inc. checks purchases for us and remembers what belongs to you. The Game contacts it at every start with the internet, also when you have not bought anything. It receives the purchase history and the purchase token of Google Play, a random identifier of this installation of the Game, the type of your device, its system, the time when you last used the Game and your IP address. RevenueCat works on our behalf and stores the data in the United States. We do not send it your name, your player code or your advertising ID. See the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy of RevenueCat</a>.</p>
+        <p>When you connect to our server, the Game tells it this random identifier. The server asks RevenueCat what was bought, so that other players see only looks that you own and so that you get the coins you paid for. The identifier and the list of packs stay only in memory while you are connected. For each purchase of coins the server keeps the number of the purchase, without the player, so that the same purchase never gives coins twice.</p>
+        <p>The Game has no analytics service of its own.</p>
 
         <h2>When You Contact Us</h2>
         <p>If you write to us, we receive your email address and everything you include in the message. We use it only to answer you and to resolve the issue. Our mailbox is hosted by Google (Gmail).</p>
@@ -101,46 +125,53 @@
 
         <h2>Device Permissions</h2>
         <ul>
-          <li><b>Internet</b>, <b>network state</b>, <b>Wi-Fi state</b> and <b>Wi-Fi multicast</b>: used to find tables nearby and to play over Wi-Fi and the internet.</li>
+          <li><b>Internet</b>, <b>local network</b>, <b>network state</b>, <b>Wi-Fi state</b> and <b>Wi-Fi multicast</b>: used to find tables nearby, to play over Wi-Fi and the internet, and for ads and purchases.</li>
           <li><b>Camera</b>: used only to scan the QR code of a table.</li>
           <li><b>Vibration</b>: used for haptic feedback.</li>
+          <li><b>Google Play billing</b>: used for purchases.</li>
+          <li><b>Advertising ID</b> and <b>advertising services of Android</b>: used by Google AdMob, see "Ads".</li>
+          <li><b>Foreground service</b>, <b>keeping the phone awake</b> and <b>biometrics</b>: come with the software for ads, purchases and signing in. The Game itself does not use them and never receives a fingerprint or a face.</li>
         </ul>
         <p>The Game does not request access to your location, contacts, microphone or all photos and files.</p>
 
         <h2>Legal Bases</h2>
         <p>Where the GDPR or a similar law applies, we rely on:</p>
         <ul>
-          <li><b>performance of a contract</b> to run internet games, accounts, friends and ratings;</li>
-          <li><b>your consent</b> for the camera and for the photo that you choose;</li>
-          <li><b>our legitimate interests</b> in protecting the server, handling reports, answering support requests and keeping the website secure;</li>
+          <li><b>performance of a contract</b> to run internet games, accounts, friends and ratings, to open an account with Google when you ask for it, and to deliver purchases and coins;</li>
+          <li><b>your consent</b> for the camera, for the photo that you choose and, where the law requires it, for ads;</li>
+          <li><b>our legitimate interests</b> in showing ads that pay for a free game where consent is not required, protecting the server, preventing fraud with purchases and coins, handling reports, answering support requests and keeping the website secure;</li>
           <li><b>legal obligations</b>, where a law requires us to keep or hand over data.</li>
         </ul>
 
         <h2>Sharing and International Transfers</h2>
-        <p>We do not sell your data. The game server is rented from Oracle Cloud and stands in Frankfurt, Germany. Data is also processed by GitHub (website) and Google (email), as described above, and is given to public authorities when the law requires it. These companies may process data outside your country, including in the United States. They describe the safeguards they use in their privacy policies.</p>
+        <p>We do not sell your data for money. The game server is rented from Oracle Cloud and stands in Frankfurt, Germany. A daily copy of its data is also kept on a computer of ours. Data is also processed by Google (ads, payments, signing in, email), RevenueCat (purchases) and GitHub (website), as described above, and is given to public authorities when the law requires it. These companies may process data outside your country, including in the United States. They describe the safeguards they use in their privacy policies.</p>
+        <p>The laws of some US states, such as California, may treat passing an advertising ID to an ad network as "sharing" or "selling". To opt out, delete the advertising ID in the settings of Android or write to us. We never treat you worse for using your rights.</p>
 
         <h2>How Long Data Is Kept</h2>
         <ul>
           <li>Data on your phone: until you clear the data of the Game or uninstall it.</li>
           <li>Account: until you delete it. <mark>TODO L5: decide when accounts that nobody uses are deleted</mark></li>
           <li>Reports: up to 180 days, or until one of the two accounts is deleted.</li>
-          <li>Backup copies of the server: about two weeks. A deleted account disappears from them after that time.</li>
-          <li>Support emails: <mark>TODO L7: retention period</mark></li>
+          <li>Numbers of coin purchases, without the player: as long as the Game sells coins, because without them a purchase could be used twice.</li>
+          <li>Backup copies of the server: about one month. A deleted account disappears from them after that time.</li>
+          <li>Purchases: Google Play and RevenueCat keep them so that you can restore what you bought. Records of sales are kept as long as tax law requires.</li>
+          <li>Data collected for ads: as Google describes in its privacy policy.</li>
+          <li>Support emails: up to 12 months after the last message.</li>
         </ul>
 
         <h2 id="delete-account">Deleting Your Account</h2>
-        <p>In the Game open "Play over the internet" ➔ "Friends and statistics" and tap "Delete the account" twice. This deletes the name, the player code, friends, requests, blocked players, statistics, rating, achievements and the reports by you and about you, and removes you from the lists of other players.</p>
+        <p>In the Game open "Settings" ➔ "Account" and tap "Delete the account" twice. This deletes the name, the player code, looks, friends, requests, blocked players, statistics, rating, achievements, the link with your Google account and the reports by you and about you, and removes you from the lists of other players. <b>Your coins and the items bought for them are deleted too and cannot be returned.</b></p>
+        <p>Packs and "No ads" belong to your Google Play account, not to the account in the Game, so they stay. To delete the record of your purchases at RevenueCat, write to us and include the order number from the receipt of Google Play. After that the Game may not be able to restore these purchases.</p>
         <p><b>Uninstalling the Game does not delete the account on the server.</b> If you no longer have the Game, write to <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a> and include your player code and your name in the Game. We may ask questions to make sure that the account is yours.</p>
 
         <h2>Your Rights</h2>
         <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal data, to restrict or object to its processing, and to withdraw consent. To use these rights, write to <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a> and include your player code, because we do not know who stands behind an account. You can also complain to the data protection authority of your country.</p>
 
         <h2>Children</h2>
-        <p><mark>TODO L3: target age group is not decided. Write this section after the decision, also for the photo and the public list of names</mark></p>
-        <p>If you believe that a child has sent us personal data, write to us and we will delete it.</p>
+        <p>The Game is not intended for children under 16, or under a higher age where the law of your country requires it. We do not knowingly collect personal data from them. If you believe that a child has sent us personal data, write to us and we will delete it.</p>
 
         <h2>Security</h2>
-        <p>The connection to our server is encrypted, and the server does not store the secret that opens your account. Wi-Fi games are not encrypted, so play them in networks that you trust. No method of storage or transfer is completely secure, so we cannot guarantee absolute security.</p>
+        <p>The connection to our server is encrypted, and the server does not store the secret that opens your account. Wi-Fi games are not encrypted, so play them in networks that you trust. No method of storage or transfer is completely secure, so we cannot guarantee absolute security. If a breach affects your personal data, we will inform you and the authorities as the law requires.</p>
 
         <h2>Changes to This Policy</h2>
         <p>We will update this page when the Game or the law changes, and will change the effective date above. If a change is significant, we will also tell you in the Game. Previous versions are available on request.</p>
