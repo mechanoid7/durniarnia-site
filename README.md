@@ -2,7 +2,7 @@
 
 Landing page, Privacy Policy, Terms of Service, the page behind the links to a table and AdMob `app-ads.txt` for the Android game **Durniarnia** (`com.nvos.durniarnia`). Plain static HTML, no build step. The landing page is in English and Ukrainian, the legal pages are English only.
 
-> **Status:** the game is not released, and the legal texts are drafts that must be checked before release (see [Open TODOs](#open-todos)).
+> **Status:** the game is not released yet. The legal texts are dated 27 December 2026; what is still open is in [Open TODOs](#open-todos).
 
 - **Website:** https://durniarnia.nvos.com.ua/
 - **Privacy Policy:** https://durniarnia.nvos.com.ua/privacy-policy.html
@@ -16,10 +16,10 @@ Landing page, Privacy Policy, Terms of Service, the page behind the links to a t
 
 A link `https://durniarnia.nvos.com.ua/t/?123456` opens the installed game at this table. The game needs two things from this website, so do not rename or remove them:
 
-- `.well-known/assetlinks.json` tells Android that the domain belongs to the game. It holds the SHA-256 fingerprints of the keys that sign the game: three of Google Play (two for Android 17 and later, one for older versions; Play Console ➔ App signing) and, as the last one, the debug key of the owner's computer for test builds. **Remove the debug key before the release.** `.nojekyll` is needed too, because without it GitHub Pages leaves out folders that start with a dot.
+- `.well-known/assetlinks.json` tells Android that the domain belongs to the game. It holds the SHA-256 fingerprints of the keys that sign the game: three of Google Play (two for Android 17 and later, one for older versions; Play Console ➔ App signing). A test build with the debug key is not in it, so on such a phone the links open this website. `.nojekyll` is needed too, because without it GitHub Pages leaves out folders that start with a dot.
 - `t/index.html` with `t/texts.json` shows the code on a phone without the game.
 
-Check on a phone: `adb shell pm get-app-links com.nvos.durniarnia` has to say `verified`.
+Check on a phone: `adb shell pm get-app-links com.nvos.durniarnia` has to say `verified` for a build from Google Play.
 
 ---
 
@@ -62,17 +62,16 @@ When a page changes, update its `lastmod` in `sitemap.xml`.
 |---|---|---|
 | S1 | Replace "Coming soon on Google Play" with the store link | `index.html` |
 
-### Legal (blocks release)
+### Legal
 
-Every item is highlighted on the page. The minimum age is 16, decided by the owner on 26 December 2026; the target audience in Play Console must match. Two answers follow the Fuel Counter website and still need a confirmation of the owner: laws of Ukraine, support emails kept for up to 12 months. The whole text also needs a check by a person with legal knowledge, who should also say whether a Ukrainian version is required. After that, remove the draft notice from both pages.
+The dates, the description of the operator (without a postal address), the laws of Ukraine and the 12 months for support emails follow the published Fuel Counter website. The minimum age is 16, decided by the owner on 26 December 2026; the target audience in Play Console must match.
 
 | ID | What | Where |
 |---|---|---|
-| L1 | Effective date | both pages |
-| L2 | Postal address and registration details of the operator | both pages |
-| L5 | When accounts that nobody uses are deleted; the game server does not delete them now | privacy |
+| L5 | Accounts with games stay until the player deletes them. The GDPR asks for a limit, so decide after how long unused ones are deleted; the game server deletes only empty ones, after 14 days | privacy |
+| L6 | A check by a person with legal knowledge, who also says whether a postal address and a Ukrainian version are required | both pages |
 
-Update the legal pages when the game starts to collect, show or sell something new, or when the game server moves to another country.
+Update the legal pages, their dates and `sitemap.xml` when the game starts to collect, show or sell something new, or when the game server moves to another country.
 
 ---
 

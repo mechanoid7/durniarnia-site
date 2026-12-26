@@ -16,13 +16,12 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     .legal-content h1 { font-size: 2rem; font-weight: 800; color: #0f172a; letter-spacing: -0.025em; margin-bottom: 1rem; }
-    .legal-content h2 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-top: 2rem; margin-bottom: 0.5rem; }
+    .legal-content h2 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-top: 2rem; margin-bottom: 0.5rem; scroll-margin-top: 5rem; }
     .legal-content p { margin-bottom: 1rem; line-height: 1.75; color: #475569; }
     .legal-content ul { margin-left: 1.5rem; margin-bottom: 1.25rem; list-style-type: disc; color: #475569; }
     .legal-content li { margin-bottom: 0.5rem; line-height: 1.65; }
     .legal-content a { color: #7e22ce; text-decoration: underline; text-underline-offset: 2px; }
     .legal-content a:hover { color: #581c87; }
-    .legal-content mark { background: #fde047; color: #422006; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-weight: 600; }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col font-sans antialiased">
@@ -43,16 +42,11 @@
   <!-- Main Content -->
   <main class="flex-grow max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-6 sm:p-12">
-      <!-- Remove this notice when every TODO on the page is resolved -->
-      <div class="mb-8 rounded-xl border-2 border-yellow-400 bg-yellow-50 p-4 text-sm leading-relaxed text-yellow-950">
-        <strong>Draft, not in force yet.</strong> The game is not released. This text describes the test build of the game, where the ads and the store are test ones. Highlighted TODO items must be resolved, and the text checked, before release.
-      </div>
-
       <div class="legal-content">
         <h1>Privacy Policy</h1>
-        <p>Effective date: <mark>TODO L1: effective date</mark></p>
-        <p>This policy explains what data is processed when you play the mobile game <b>Durniarnia</b> (the "Game", Android package <code>com.nvos.durniarnia</code>) or visit this website. The Game is operated by FOP Nikita Vostrykov ("we", "us"), who is the data controller for the processing described here.</p>
-        <p>Contact: <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a>. <mark>TODO L2: postal address and registration details of the operator</mark></p>
+        <p>Effective date and last update: 27 December 2026</p>
+        <p>This policy explains what data is processed when you play the mobile game <b>Durniarnia</b> (in Ukrainian <b>Дурнярня</b>; the "Game", Android package <code>com.nvos.durniarnia</code>) or visit this website. The Game is published on Google Play under the developer name NVOS and operated by FOP Nikita Vostrykov, a sole proprietor registered in Ukraine ("we", "us"), who is the data controller for the processing described here.</p>
+        <p>Contact: <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a>.</p>
 
         <h2>Summary</h2>
         <ul>
@@ -81,7 +75,9 @@
           <li>the looks you chose: hat, avatar, deck, table and effects;</li>
           <li>your friends, friend requests and blocked players;</li>
           <li>your statistics, rating, season, best league and achievements;</li>
-          <li>your coins, the items you bought for them, and how many ads you watched for coins on the last day.</li>
+          <li>your coins, the items you bought for them, and how many ads you watched for coins on the last day;</li>
+          <li>for each purchase of coins its number, the number of coins and a one-way code (hash) of the random identifier described in "Purchases", to take the coins back after a refund;</li>
+          <li>the day of your last visit.</li>
         </ul>
         <p>While you play, the server also processes your IP address, your moves, looks, phrases and reactions. The IP address is kept only in memory, to limit the number of connections and tables and to protect the server. We do not write it to a log. Tables are not saved.</p>
         <p><b>Who sees what.</b> Everybody at the table sees your name, looks, moves, phrases and reactions. Friends see your statistics, rating and whether you are playing. The list of the best 100 players of a season shows names and ratings to everybody who plays over the internet, without player codes.</p>
@@ -114,7 +110,7 @@
         <h2>Purchases</h2>
         <p>Google Play takes the payment. We do not receive the number of your card. As the seller we can see the details of an order in Google Play, such as its number, product, price, date and country.</p>
         <p>RevenueCat, Inc. checks purchases for us and remembers what belongs to you. The Game contacts it at every start with the internet, also when you have not bought anything. It receives the purchase history and the purchase token of Google Play, a random identifier of this installation of the Game, the type of your device, its system, the time when you last used the Game and your IP address. RevenueCat works on our behalf and stores the data in the United States. We do not send it your name, your player code or your advertising ID. See the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy of RevenueCat</a>.</p>
-        <p>When you connect to our server, the Game tells it this random identifier. The server asks RevenueCat what was bought, so that other players see only looks that you own and so that you get the coins you paid for. The identifier and the list of packs stay only in memory while you are connected. For each purchase of coins the server keeps the number of the purchase, without the player, so that the same purchase never gives coins twice.</p>
+        <p>When you connect to our server, the Game tells it this random identifier. The server asks RevenueCat what was bought, so that other players see only looks that you own and so that you get the coins you paid for. The identifier and the list of packs stay only in memory while you are connected. For each purchase of coins the server keeps the number of the purchase, so that the same purchase never gives coins twice. It is also in your account, with a one-way code of the identifier, so that the coins of a refunded purchase can be taken back.</p>
         <p>The Game has no analytics service of its own.</p>
 
         <h2>When You Contact Us</h2>
@@ -150,9 +146,10 @@
         <h2>How Long Data Is Kept</h2>
         <ul>
           <li>Data on your phone: until you clear the data of the Game or uninstall it.</li>
-          <li>Account: until you delete it. <mark>TODO L5: decide when accounts that nobody uses are deleted</mark></li>
+          <li>Account: until you delete it. An account without games, friends, coins, items and a Google sign-in is deleted after 14 days without a visit. Other accounts stay, also when nobody uses them.</li>
+          <li>Player code of a deleted account, without anything else: 180 days, so that a restored backup copy does not bring the account back.</li>
           <li>Reports: up to 180 days, or until one of the two accounts is deleted.</li>
-          <li>Numbers of coin purchases, without the player: as long as the Game sells coins, because without them a purchase could be used twice.</li>
+          <li>Numbers of coin purchases: in the account until it is deleted, and without the player as long as the Game sells coins, because without them a purchase could be used twice.</li>
           <li>Backup copies of the server: about one month. A deleted account disappears from them after that time.</li>
           <li>Purchases: Google Play and RevenueCat keep them so that you can restore what you bought. Records of sales are kept as long as tax law requires.</li>
           <li>Data collected for ads: as Google describes in its privacy policy.</li>
@@ -160,7 +157,7 @@
         </ul>
 
         <h2 id="delete-account">Deleting Your Account</h2>
-        <p>In the Game open "Settings" ➔ "Account" and tap "Delete the account" twice. This deletes the name, the player code, looks, friends, requests, blocked players, statistics, rating, achievements, the link with your Google account and the reports by you and about you, and removes you from the lists of other players. <b>Your coins and the items bought for them are deleted too and cannot be returned.</b></p>
+        <p>This is how you delete your account in the game Durniarnia (Дурнярня) and its data. In the Game open "Settings" ➔ "Account" and tap "Delete the account" twice. This deletes the name, the player code, looks, friends, requests, blocked players, statistics, rating, achievements, the link with your Google account and the reports by you and about you, and removes you from the lists of other players. <b>Your coins and the items bought for them are deleted too and cannot be returned.</b></p>
         <p>Packs and "No ads" belong to your Google Play account, not to the account in the Game, so they stay. To delete the record of your purchases at RevenueCat, write to us and include the order number from the receipt of Google Play. After that the Game may not be able to restore these purchases.</p>
         <p><b>Uninstalling the Game does not delete the account on the server.</b> If you no longer have the Game, write to <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a> and include your player code and your name in the Game. We may ask questions to make sure that the account is yours.</p>
 
@@ -171,13 +168,13 @@
         <p>The Game is not intended for children under 16, or under a higher age where the law of your country requires it. We do not knowingly collect personal data from them. If you believe that a child has sent us personal data, write to us and we will delete it.</p>
 
         <h2>Security</h2>
-        <p>The connection to our server is encrypted, and the server does not store the secret that opens your account. Wi-Fi games are not encrypted, so play them in networks that you trust. No method of storage or transfer is completely secure, so we cannot guarantee absolute security. If a breach affects your personal data, we will inform you and the authorities as the law requires.</p>
+        <p>The connection to our server is encrypted, and the server does not store the secret that opens your account. Wi-Fi games are encrypted too, but the phones cannot check who opened a table, and the name of its host is visible in the local network while others look for tables. So play them in networks that you trust. No method of storage or transfer is completely secure, so we cannot guarantee absolute security. If a breach affects your personal data, we will inform you and the authorities as the law requires.</p>
 
         <h2>Changes to This Policy</h2>
         <p>We will update this page when the Game or the law changes, and will change the effective date above. If a change is significant, we will also tell you in the Game. Previous versions are available on request.</p>
 
         <h2>Contact</h2>
-        <p>Questions about privacy: <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a>.</p>
+        <p>FOP Nikita Vostrykov (NVOS), Ukraine<br>Email: <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a></p>
       </div>
     </div>
   </main>
