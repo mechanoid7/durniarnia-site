@@ -44,14 +44,15 @@
     <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 p-6 sm:p-12">
       <div class="legal-content">
         <h1>Privacy Policy</h1>
-        <p>Effective date and last update: 28 December 2026</p>
+        <p>Effective date and last update: 30 December 2026</p>
         <p>This policy explains what data is processed when you play the mobile game <b>Durniarnia</b> (in Ukrainian <b>Дурнярня</b>; the "Game", Android package <code>com.nvos.durniarnia</code>) or visit this website. The Game is published on Google Play under the developer name NVOS and operated by FOP Nikita Vostrykov, a sole proprietor registered in Ukraine ("we", "us"), who is the data controller for the processing described here.</p>
         <p>Contact: <a href="mailto:nvos.dev@gmail.com">nvos.dev@gmail.com</a>.</p>
 
         <h2>Summary</h2>
         <ul>
-          <li>Games with bots work without the internet. We receive nothing about them.</li>
-          <li>In a Wi-Fi game the phones talk to each other directly. We receive nothing.</li>
+          <li>Games with bots work without the internet. We receive nothing about them, unless you allow statistics.</li>
+          <li>In a Wi-Fi game the phones talk to each other directly. We receive nothing, unless you allow statistics.</li>
+          <li>Statistics and crash reports are off until you say "yes". You can change your answer in the settings at any time.</li>
           <li>For internet games our server keeps a small account: the name you typed, your friends, your statistics, your rating and your coins. We do not ask for an email address, a phone number or a real name.</li>
           <li>Internet games, friends and coins need a sign-in with Google; games with bots and over Wi-Fi do not. We keep only a one-way code of your Google account, not your email address.</li>
           <li>The version on Google Play has no ads and no shop yet. Later versions show ads from Google AdMob between games with bots. Purchases are paid through Google Play and checked by RevenueCat. We never see your card.</li>
@@ -113,7 +114,17 @@
         <p>Google Play takes the payment. We do not receive the number of your card. As the seller we can see the details of an order in Google Play, such as its number, product, price, date and country.</p>
         <p>RevenueCat, Inc. checks purchases for us and remembers what belongs to you. The Game contacts it at every start with the internet, also when you have not bought anything. It receives the purchase history and the purchase token of Google Play, a random identifier of this installation of the Game, the type of your device, its system, the time when you last used the Game and your IP address. RevenueCat works on our behalf and stores the data in the United States. We do not send it your name, your player code or your advertising ID. See the <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy of RevenueCat</a>.</p>
         <p>When you connect to our server, the Game tells it this random identifier. The server asks RevenueCat what was bought, so that other players see only looks that you own and so that you get the coins you paid for. The identifier and the list of packs stay only in memory while you are connected. For each purchase of coins the server keeps the number of the purchase, so that the same purchase never gives coins twice. It is also in your account, with a one-way code of the identifier, so that the coins of a refunded purchase can be taken back.</p>
-        <p>The Game has no analytics service of its own.</p>
+
+        <h2>Statistics and Crash Reports</h2>
+        <p>This section applies from the first version that asks you about it. At the first start the Game asks whether it may use Google Analytics for Firebase and Firebase Crashlytics. Nothing is sent to them before you say "yes", and the whole Game works the same after a "no". You can change your answer in "Settings" ➔ "Statistics and crash reports".</p>
+        <p>If you agree, Google receives:</p>
+        <ul>
+          <li>random identifiers of this installation of the Game;</li>
+          <li>the model of the device, the version of Android and of the Game, the language and the country, which Google estimates from your IP address;</li>
+          <li>how you use the Game: starts, time in the Game, opened screens, and for each deal its start and end, the mode, the number of players, the level of the bots and whether you lost;</li>
+          <li>after a crash or a freeze: the time, the state of the device and the place in the program where it happened.</li>
+        </ul>
+        <p>We do not send your name, photo, player code, cards or the codes of tables there, and we do not use the advertising ID or this data for ads. We use it only to find errors and to improve the Game. When you switch it off, the Game stops sending, deletes the reports that were not sent yet and resets the identifier of Google Analytics. Google works on our behalf, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy and Security in Firebase</a>.</p>
 
         <h2>When You Contact Us</h2>
         <p>If you write to us, we receive your email address and everything you include in the message. We use it only to answer you and to resolve the issue. Our mailbox is hosted by Google (Gmail).</p>
@@ -136,13 +147,13 @@
         <p>Where the GDPR or a similar law applies, we rely on:</p>
         <ul>
           <li><b>performance of a contract</b> to run internet games, accounts, friends and ratings, to open an account with Google when you ask for it, and to deliver purchases and coins;</li>
-          <li><b>your consent</b> for the camera, for the photo that you choose and, where the law requires it, for ads;</li>
+          <li><b>your consent</b> for the camera, for the photo that you choose, for statistics and crash reports and, where the law requires it, for ads;</li>
           <li><b>our legitimate interests</b> in showing ads that pay for a free game where consent is not required, protecting the server, preventing fraud with purchases and coins, handling reports, answering support requests and keeping the website secure;</li>
           <li><b>legal obligations</b>, where a law requires us to keep or hand over data.</li>
         </ul>
 
         <h2>Sharing and International Transfers</h2>
-        <p>We do not sell your data for money. The game server is rented from Oracle Cloud and stands in Frankfurt, Germany. A daily copy of its data is also kept on a computer of ours. Data is also processed by Google (ads, payments, signing in, email), RevenueCat (purchases) and GitHub (website), as described above, and is given to public authorities when the law requires it. These companies may process data outside your country, including in the United States. They describe the safeguards they use in their privacy policies.</p>
+        <p>We do not sell your data for money. The game server is rented from Oracle Cloud and stands in Frankfurt, Germany. A daily copy of its data is also kept on a computer of ours. Data is also processed by Google (ads, payments, signing in, statistics and crash reports, email), RevenueCat (purchases) and GitHub (website), as described above, and is given to public authorities when the law requires it. These companies may process data outside your country, including in the United States. They describe the safeguards they use in their privacy policies.</p>
         <p>The laws of some US states, such as California, may treat passing an advertising ID to an ad network as "sharing" or "selling". To opt out, delete the advertising ID in the settings of Android or write to us. We never treat you worse for using your rights.</p>
 
         <h2>How Long Data Is Kept</h2>
@@ -154,6 +165,7 @@
           <li>Numbers of coin purchases: in the account until it is deleted, and without the player as long as the Game sells coins, because without them a purchase could be used twice.</li>
           <li>Backup copies of the server: about one month. A deleted account disappears from them after that time.</li>
           <li>Purchases: Google Play and RevenueCat keep them so that you can restore what you bought. Records of sales are kept as long as tax law requires.</li>
+          <li>Statistics about single installations: up to 14 months. Crash reports: 90 days.</li>
           <li>Data collected for ads: as Google describes in its privacy policy.</li>
           <li>Support emails: up to 12 months after the last message.</li>
         </ul>
