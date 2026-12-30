@@ -2,13 +2,13 @@
 
 Landing page, Privacy Policy, Terms of Service, the page behind the links to a table and AdMob `app-ads.txt` for the Android game **Durniarnia** (`com.nvos.durniarnia`). Plain static HTML, no build step. The landing page is in English and Ukrainian, the legal pages are English only.
 
-> **Status:** the game is not released yet. The legal texts are dated 27 December 2026; what is still open is in [Open TODOs](#open-todos).
+> **Status:** the game is on Google Play since 29 December 2026, without ads and the shop. What is still open is in [Open TODOs](#open-todos).
 
 - **Website:** https://durniarnia.nvos.com.ua/
 - **Privacy Policy:** https://durniarnia.nvos.com.ua/privacy-policy.html
 - **Deleting an account:** https://durniarnia.nvos.com.ua/privacy-policy.html#delete-account
 - **Terms of Service:** https://durniarnia.nvos.com.ua/terms.html
-- **Google Play:** not published yet
+- **Google Play:** https://play.google.com/store/apps/details?id=com.nvos.durniarnia
 
 ---
 
@@ -60,7 +60,8 @@ When a page changes, update its `lastmod` in `sitemap.xml`.
 
 | ID | What | Where |
 |---|---|---|
-| S1 | Replace "Coming soon on Google Play" with the store link | `index.html` |
+| S2 | When the shop opens: remove "Coming later" from its two cards and "No ads and no shop yet" | `index.html`, `assets/i18n/uk.js` |
+| S3 | When version 8 is public: say that name, looks and settings come back too, and that the search for Wi-Fi tables hides the name of the host | `index.html`, `assets/i18n/uk.js`, privacy |
 
 ### Legal
 
