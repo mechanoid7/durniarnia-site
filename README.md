@@ -61,7 +61,6 @@ When a page changes, update its `lastmod` in `sitemap.xml`.
 | ID | What | Where |
 |---|---|---|
 | S2 | When the shop opens: remove "Coming later" from its two cards and "No ads and no shop yet" | `index.html`, `assets/i18n/uk.js` |
-| S3 | When version 8 is public: say that name, looks and settings come back too, and that the search for Wi-Fi tables hides the name of the host | `index.html`, `assets/i18n/uk.js`, privacy |
 
 ### Legal
 

@@ -36,7 +36,7 @@ window.DRN_I18N.uk = {
   "Coins and Helpers": "Монети й помічники",
   "Coming later. Coins buy a single hat, or a helper at a table with friends: peek at two cards or take a card back. Everybody sees who used one, and rated games have none.": "З'явиться згодом. За монети можна взяти одну шапку або помічника за столом із друзями: підглянути дві карти чи повернути свою. Усі бачать, хто ним скористався, а в рейтингових іграх їх немає.",
   "Your Account Moves With You": "Акаунт переїде з тобою",
-  "Sign in with Google, and your friends, rating and achievements open on a new phone. Games with bots and over Wi-Fi do not need it.": "Увійди через Google, і друзі, рейтинг та досягнення відкриються на новому телефоні. Для гри з ботами та по Wi-Fi це не потрібно.",
+  "Sign in with Google, and your name, looks, settings, friends, rating and achievements come back on a new phone. Games with bots and over Wi-Fi do not need it.": "Увійди через Google, і ім'я, вигляд, налаштування, друзі, рейтинг та досягнення повернуться на новому телефоні. Для гри з ботами та по Wi-Fi це не потрібно.",
   "A table with four players: one card is beaten, two are waiting": "Стіл на чотирьох: одну карту відбито, дві ще чекають",
   "The end of a deal: the loser wears a frog hat and epaulets of sixes": "Кінець бою: на дурні шапка з жабою і погони з шісток",
   "The wardrobe with hats for the loser": "Гардероб із шапками для дурня",
